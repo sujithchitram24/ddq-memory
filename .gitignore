@@ -5,3 +5,5 @@ __pycache__/
 storage/
 .pytest_cache/
 .DS_Store
+.coverage
+coverage.xml

@@ -21,7 +21,11 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest==8.3.5", "fpdf2==2.8.3"]
+dev = [
+    "pytest==8.3.5",
+    "fpdf2==2.8.3",
+    "pytest-cov>=7.1.0",
+]
 # Optional: real LLM answer generation. Install with: uv sync --group llm
 llm = ["anthropic>=1.0"]
 

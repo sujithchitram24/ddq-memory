@@ -1,4 +1,6 @@
 # Structured DDQ Memory
+[![CI](https://github.com/sujithchitram24/ddq-memory/actions/workflows/ci.yml/badge.svg)](https://github.com/sujithchitram24/ddq-memory/actions/workflows/ci.yml)
+
 Built over four days as a proof of work.
 
 **Does keeping financial tables as structured, typed data make evidence for LLM answers
@@ -47,6 +49,7 @@ uv sync
 uv run python -m scripts.make_corpus     # generate synthetic documents + failure fixtures
 uv run alembic upgrade head              # create the schema
 uv run pytest                            # 57 tests
+uv run pytest --cov=app                  # with coverage (92% of app/)
 uv run python -m scripts.run_eval        # full experiment -> reports/results.md
 ```
 
